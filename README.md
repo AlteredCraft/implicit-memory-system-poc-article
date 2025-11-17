@@ -1,10 +1,14 @@
-# Memory System v2
+# Implicit Memory System
 
 Companion app for **"The Memory Illusion v2: From Explicit Commands to Implicit Trust"**
 
 A demonstration of Claude's autonomous memory management using Anthropic's Memory Tool. Claude decides what to remember from your conversations and manages its own persistent memory across sessions.
 
 **Article:** [The Memory Illusion: Teaching Your LLM to Remember](https://alteredcraft.com/p/the-memory-illusion-teaching-your)
+
+---
+
+☝️ : **I'm continuing to work on this project at this [repo](https://github.com/AlteredCraft/implicit-memory-system-poc). I've ported it to a web interface and have been adding visualization features.**
 
 ---
 
